@@ -1,0 +1,5 @@
+1. Le dossier de travail contient des fichiers édités, la zone de preparation sélectionne les changements prets, et l'historique archive les versions validées.
+2. Git status permet de voir l'etat du dépôt avant et après un git add
+3. Un message clair permet de comprendre rapidement l'objectif de chaque modification dans l'historique du projet.
+4. Git est un logiciel de gestion de versions,Github est une plateforme en ligne pour les partager
+
